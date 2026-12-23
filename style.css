@@ -150,3 +150,18 @@ body.teaching .contact p{font-size:18px}
 body.teaching .email{font-family:var(--sans);font-style:normal;font-size:26px}
 body.teaching footer{font-size:14px}
 @media(max-width:800px){body.teaching .section-title{font-size:27px}body.teaching .email{font-size:20px}}
+
+/* Phones: a two-row menu bar that scrolls away with the page */
+.section{scroll-margin-top:72px}
+@media(max-width:800px){
+  .topbar{position:static}
+  .nav{row-gap:8px}
+  .nav-right{display:contents}
+  .langs{margin-left:auto}
+  .nav-links{order:1;flex-basis:100%}
+  .section{scroll-margin-top:0}
+}
+@media(max-width:389px){
+  .nav{padding:10px 14px}.brand{font-size:20px}.nav-links{gap:8px}.teach{padding:4px 9px;font-size:15px}
+  .langs{gap:0;font-size:16px}.langs a{padding:6px 5px}
+}
