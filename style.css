@@ -64,7 +64,7 @@ html[lang=ru] h1{font-size:clamp(40px,5.6vw,74px);letter-spacing:-.005em}
 }
 .book-copy small{display:block;font-style:italic;font-size:17px;color:var(--brass);margin-bottom:36px}
 .book-copy strong{display:block;font-weight:500;font-size:31px;line-height:1.18;color:#f3e9cf}
-.book-copy span{display:block;margin-top:36px;padding-top:20px;border-top:1px solid rgba(184,145,74,.5);font-size:16px;color:var(--on-dark-soft)}
+.book-copy>span{display:block;margin-top:36px;padding-top:20px;border-top:1px solid rgba(184,145,74,.5);font-size:16px;color:var(--on-dark-soft)}
 
 /* ---- paper sections ---- */
 .section{background:var(--paper)}
@@ -165,3 +165,6 @@ body.teaching footer{font-size:14px}
   .nav{padding:10px 14px}.brand{font-size:20px}.nav-links{gap:8px}.teach{padding:4px 9px;font-size:15px}
   .langs{gap:0;font-size:16px}.langs a{padding:6px 5px}
 }
+
+/* even out the lines of the short panel sentence */
+.book-copy strong span{display:block;text-wrap:balance}
